@@ -2,7 +2,7 @@ Submission Header: Problem 4 - AI Voice Agent Safety & Invariant Verification
 Candidate Name: Yuvraj
 Institution & Roll Identifier: VIT Bhopal University | 23BAI11063
 GitHub Repository Link: https://github.com/Yuvraj-Soni007/yubi-challenge-23BAI11063-v2
-Target Commit Hash: d7e60e18de215c43a21c7d208cab0fa7472d1b31
+Target Commit Hash: 1e31ccd0f9c55866702b425a9e546895ada49366
 
 ### 1. Problem Definition
 Voice agents handle high-volume (100k+ daily) financial calls where unauthorized Personally Identifiable Information (PII) sharing, missing recording disclosures, unauthorized financial promises, and abusive language pose severe regulatory and compliance risks. Relying on heavy LLM-as-a-judge pipelines at this scale introduces prohibitive latency, cost, and non-determinism. The objective is a deterministic, high-throughput validation system that continuously audits call transcripts against strict safety invariants with zero critical false negatives.
